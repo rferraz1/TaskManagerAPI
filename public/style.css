@@ -1,0 +1,162 @@
+:root {
+  --bg: #f6f1e8;
+  --paper: #fffaf2;
+  --ink: #1a1a1a;
+  --muted: #5b5b5b;
+  --accent: #1f6f5b;
+  --accent-2: #e28c37;
+  --border: #e3d9c8;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top right, #fdf7ec 0, #f4e8d7 40%, #f2e0c9 100%);
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 48px 20px 72px;
+  display: grid;
+  gap: 28px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 8px 0 6px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.75rem;
+  color: var(--accent-2);
+  margin: 0;
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+input,
+textarea,
+select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button#refresh {
+  background: var(--accent-2);
+}
+
+.tasks {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.task {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  background: white;
+  display: grid;
+  gap: 8px;
+}
+
+.task h3 {
+  margin: 0;
+}
+
+.task p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.task-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-actions select {
+  padding: 6px 8px;
+}
+
+.task-actions button {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+footer {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  .panel-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

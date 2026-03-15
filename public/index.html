@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Manager API</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <p class="eyebrow">Portfolio Project</p>
+        <h1>Task Manager</h1>
+        <p class="subtitle">API REST com Node.js + Express e armazenamento em memória.</p>
+      </header>
+
+      <section class="panel">
+        <h2>Criar tarefa</h2>
+        <form id="task-form">
+          <label>
+            Título
+            <input type="text" name="title" placeholder="Ex: Estudar Node.js" required />
+          </label>
+          <label>
+            Descrição
+            <textarea name="description" rows="3" placeholder="Detalhes da tarefa"></textarea>
+          </label>
+          <label>
+            Status
+            <select name="status">
+              <option value="pending">pending</option>
+              <option value="in progress">in progress</option>
+              <option value="completed">completed</option>
+            </select>
+          </label>
+          <button type="submit">Adicionar</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Tarefas</h2>
+          <button id="refresh">Atualizar</button>
+        </div>
+        <div id="tasks" class="tasks"></div>
+      </section>
+
+      <footer>
+        <p>API rodando em <span>http://localhost:3000</span></p>
+      </footer>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
